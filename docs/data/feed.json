@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-11-28T23:46:14.169678+00:00",
+  "generated_at": "2026-11-29T07:42:32.653133+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
+      "title": "chore: auto-update lessons.json, public counts and generated pages",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5963",
+      "timestamp": "2026-11-29T06:12:03Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
       "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5945",
-      "timestamp": "2026-11-28T17:58:28Z",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5962",
+      "timestamp": "2026-11-29T06:10:48Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(gate): allowlist the two names in #5860 that really are public tools",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5944",
-      "timestamp": "2026-11-28T15:58:51Z",
+      "title": "feat(lessons): the poisoned-conversation defect, from #4195 and #4113",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5961",
+      "timestamp": "2026-11-29T05:47:22Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(deps): bump the github-actions group with 2 updates",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5594",
-      "timestamp": "2026-11-28T15:23:28Z",
+      "title": "feat(ci): 自动把插件包挂到 v<插件版本> 的 release 上（未签名，有意的取舍）",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5960",
+      "timestamp": "2026-11-29T05:44:20Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "ci(intake): the review band either finishes or goes red",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5942",
-      "timestamp": "2026-11-28T14:49:08Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "fix(intake): read the Problem section under the heading an agent actually writes",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5941",
-      "timestamp": "2026-11-28T14:01:47Z",
+      "title": "fix(mcp): an unresolved resources/read is -32002, not a success envelope (adopts #5345)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/5959",
+      "timestamp": "2026-11-29T05:23:05Z",
       "source": "github"
     },
     {
