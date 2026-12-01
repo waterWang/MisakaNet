@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-11-30T13:59:59.539339+00:00",
+  "generated_at": "2026-12-01T05:54:06.960109+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "docs(handoff): redact the WSL home path that is failing the field-reports gate on main",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6016",
-      "timestamp": "2026-11-30T13:18:53Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "fix(encoding): guard every misakanet entry point, and gate it",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6015",
-      "timestamp": "2026-11-30T13:03:03Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(cindy-plugin): 1.5.26 —— 反馈闭环做减法（删定时 toast，加「插件自身问题」通道）",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6010",
-      "timestamp": "2026-11-30T12:31:25Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "fix(encoding): guard the write side in 41 scripts, and sweep the read side in tests/",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6009",
-      "timestamp": "2026-11-30T11:48:20Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
       "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6006",
-      "timestamp": "2026-11-30T10:26:32Z",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6051",
+      "timestamp": "2026-12-01T05:22:53Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "chore(lessons): the last non-ASCII lesson filename becomes ASCII, and its URL does not move",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6048",
+      "timestamp": "2026-12-01T05:08:03Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "chore(data): 市场在售版本更新为社区 1.5.34（KV 已同步）",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6050",
+      "timestamp": "2026-12-01T04:56:40Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "feat(cindy-plugin): 1.5.34 —— 经验随检索结果回来，不再依赖那个难找的开关",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6049",
+      "timestamp": "2026-12-01T04:42:45Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "chore(data): 市场在售版本更新为社区 1.5.32（KV 已同步）",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6042",
+      "timestamp": "2026-12-01T02:31:55Z",
       "source": "github"
     },
     {
