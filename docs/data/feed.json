@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-04T04:34:38.712975+00:00",
+  "generated_at": "2026-12-04T15:05:00.601115+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
+      "title": "fix(test): the anonymous-only check compared two clock ticks, not two callers",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6205",
+      "timestamp": "2026-12-04T13:27:21Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "feat+fix(cindy-plugin): hook_health 可观测性 + checkpoint 落盘统一脱敏（1.6.32 / 1.5.42, #6177）",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6181",
+      "timestamp": "2026-12-04T10:00:30Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "fix(cindy): an empty status: slipped past the index and was read as a draft by the page",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6190",
+      "timestamp": "2026-12-04T10:00:26Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "test(redaction): pin what the url_credential rule reaches, not just that its copies agree",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6193",
+      "timestamp": "2026-12-04T10:00:10Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
       "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6149",
-      "timestamp": "2026-12-03T19:30:53Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6154",
-      "timestamp": "2026-12-03T19:30:50Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "fix(ci): the auto-merge gate refused a file its own generator writes (#6168)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6182",
-      "timestamp": "2026-12-03T16:14:14Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "fix(cindy): a rescue card was labelled a draft because two defaults disagreed about a missing status",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6180",
-      "timestamp": "2026-12-03T15:21:13Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "docs(cindy-plugin): the comment said `\\b` becomes the letter `b`, but it becomes U+0008",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6176",
-      "timestamp": "2026-12-03T14:28:04Z",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6196",
+      "timestamp": "2026-12-04T09:59:59Z",
       "source": "github"
     },
     {
