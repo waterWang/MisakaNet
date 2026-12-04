@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-04T15:05:00.601115+00:00",
+  "generated_at": "2026-12-04T22:36:52.149029+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "fix(test): the anonymous-only check compared two clock ticks, not two callers",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6205",
-      "timestamp": "2026-12-04T13:27:21Z",
+      "title": "feat(heartbeat): the recurrence number gets one definition and a daily reader",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6218",
+      "timestamp": "2026-12-04T19:25:52Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat+fix(cindy-plugin): hook_health 可观测性 + checkpoint 落盘统一脱敏（1.6.32 / 1.5.42, #6177）",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6181",
-      "timestamp": "2026-12-04T10:00:30Z",
+      "title": "feat(intake): a bounty title now names the failure, so the list can be browsed",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6219",
+      "timestamp": "2026-12-04T19:21:44Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(cindy): an empty status: slipped past the index and was read as a draft by the page",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6190",
-      "timestamp": "2026-12-04T10:00:26Z",
+      "title": "fix(report): the funnel's two new counters cannot carry a decision, so the report says so",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6215",
+      "timestamp": "2026-12-04T18:37:24Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "test(redaction): pin what the url_credential rule reaches, not just that its copies agree",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6193",
-      "timestamp": "2026-12-04T10:00:10Z",
+      "title": "ci: a daily watch so the portfolio cannot quote a number the corpus outgrew",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6179",
+      "timestamp": "2026-12-04T18:14:36Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6196",
-      "timestamp": "2026-12-04T09:59:59Z",
+      "title": "fix(ci): the required DCO context is a job name, so GitHub writes it",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6213",
+      "timestamp": "2026-12-04T17:43:45Z",
       "source": "github"
     },
     {
