@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-03T02:41:22.322041+00:00",
+  "generated_at": "2026-12-04T04:34:38.712975+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "feat(bench): the 267 replay splits by overlap and language, so the headline stops averaging two populations",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6141",
-      "timestamp": "2026-12-02T19:56:06Z",
+      "title": "chore(data): sync lessons.json + refresh feed",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6149",
+      "timestamp": "2026-12-03T19:30:53Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(bench): the #2358 red quoted corpus row counts as literals, and one of them was already stale",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6142",
-      "timestamp": "2026-12-02T18:29:14Z",
+      "title": "chore: auto-update lessons.json, public counts and generated pages",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6154",
+      "timestamp": "2026-12-03T19:30:50Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(deps): pin `ws` above the pong-doom advisory, which blocks every release PR",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6138",
-      "timestamp": "2026-12-02T16:55:28Z",
+      "title": "fix(ci): the auto-merge gate refused a file its own generator writes (#6168)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6182",
+      "timestamp": "2026-12-03T16:14:14Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "docs(ci): the batch waits for a stranger's pull request, and here is the 35 minutes",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6135",
-      "timestamp": "2026-12-02T14:44:55Z",
+      "title": "fix(cindy): a rescue card was labelled a draft because two defaults disagreed about a missing status",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6180",
+      "timestamp": "2026-12-03T15:21:13Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "test(search): a red says which corpus it measured, and a rate carries its denominator",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6136",
-      "timestamp": "2026-12-02T14:37:31Z",
+      "title": "docs(cindy-plugin): the comment said `\\b` becomes the letter `b`, but it becomes U+0008",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6176",
+      "timestamp": "2026-12-03T14:28:04Z",
       "source": "github"
     },
     {
