@@ -1,35 +1,42 @@
 {
-  "generated_at": "2026-12-08T04:29:03.771969+00:00",
+  "generated_at": "2026-12-08T18:48:32.702828+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "fix(site): the pictograph gate read the corpus as chrome, and reddened two intake batches",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6476",
-      "timestamp": "2026-12-08T03:58:29Z",
+      "title": "docs(handoff): vol 59 — the backlog said 251, the label said answered, and one of them was lying",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6506",
+      "timestamp": "2026-12-08T17:28:35Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(issues): a `keep` issue is a surface — reopen it, and stop relying on a remember-to-add list",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6433",
-      "timestamp": "2026-12-08T02:53:44Z",
+      "title": "fix(intake): `answered` requires an answer from someone with write access — plus a cleanup mode",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6505",
+      "timestamp": "2026-12-08T16:05:13Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(ci): `gh api --slurp` cannot be combined with `--jq` — the notifier died on its first live run",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6432",
-      "timestamp": "2026-12-07T18:41:47Z",
+      "title": "fix(autopilot): render the digest from D1 `pending` rows, so closing a question cannot delete it from the list",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6504",
+      "timestamp": "2026-12-08T14:34:56Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(cindy-plugin): 分布式衍算网络, with a one-line description",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6425",
-      "timestamp": "2026-12-07T17:38:24Z",
+      "title": "chore(plugin): stop publishing plugin releases from this repository — the marketplace is the update channel",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6503",
+      "timestamp": "2026-12-08T13:42:52Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "fix(intake): an unreadable digest thread must not become a second record comment",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6501",
+      "timestamp": "2026-12-08T10:45:16Z",
       "source": "github"
     },
     {
@@ -49,13 +56,6 @@
         "scope:repo"
       ],
       "timestamp": "2026-11-12T13:55:20Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "fix(intake): one intake converts to one lesson, and the lesson channel arms itself",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/3361",
-      "timestamp": "2026-10-17T06:11:44Z",
       "source": "github"
     },
     {
