@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-12T02:37:00.610940+00:00",
+  "generated_at": "2026-12-12T18:34:01.586464+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "docs(automation): a branch name an automation owns is not a workspace",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6613",
-      "timestamp": "2026-12-11T09:49:46Z",
+      "title": "docs(handoff): vol 63 §1 counted two salvage closures as the needs-info clock's proof",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6638",
+      "timestamp": "2026-12-12T10:20:59Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6610",
-      "timestamp": "2026-12-11T08:22:45Z",
+      "title": "fix(triage): the `needs-info` clock could never fire — every row also carries `needs-salvage`",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6637",
+      "timestamp": "2026-12-12T10:09:32Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(lessons): publish #6579 and #6580 — retry on a branch the automation does not own",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6607",
-      "timestamp": "2026-12-11T07:42:21Z",
+      "title": "docs(handoff): vol 63's §5.2 named a dependency the exporter does not have",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6636",
+      "timestamp": "2026-12-12T07:34:34Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-11",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6609",
-      "timestamp": "2026-12-11T06:41:23Z",
+      "title": "docs(handoff): vol 63 — a field your own automation writes measures the automation",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6633",
+      "timestamp": "2026-12-12T06:41:36Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6606",
-      "timestamp": "2026-12-11T05:58:44Z",
+      "title": "revert(ci): the probe answered its question, so it goes back out",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6632",
+      "timestamp": "2026-12-12T05:42:46Z",
       "source": "github"
     },
     {
