@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-14T01:07:32.408294+00:00",
+  "generated_at": "2026-12-14T19:41:25.556670+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "chore(deps): bump the github-actions group with 4 updates",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6665",
-      "timestamp": "2026-12-14T00:49:38Z",
+      "title": "fix(board): digest 行的 id 真的用 comment_id（pending SELECT 漏了这一列）",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6699",
+      "timestamp": "2026-12-14T19:31:50Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(deps-dev): bump wrangler from 4.171.0 to 4.173.1 in the npm group",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6662",
-      "timestamp": "2026-12-14T00:47:32Z",
+      "title": "docs(handoff): vol 67 — unanswered board live; zero-review answers via quarantine + weighted promotion",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6698",
+      "timestamp": "2026-12-14T18:29:18Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(deps): update mkdocs-git-revision-date-localized-plugin requirement from >=1.7.3 to >=1.8.0 in the pip group across 1 directory",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6663",
-      "timestamp": "2026-12-14T00:44:26Z",
+      "title": "fix(site): browse block as three visual units（#6565 搬到当前 main 重生成）",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6696",
+      "timestamp": "2026-12-14T18:16:31Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "ci(docs): a requirements-docs.txt bump installs itself on the PR",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6667",
-      "timestamp": "2026-12-14T00:08:49Z",
+      "title": "fix(question-answers): honor promoted answer pins in sync",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6697",
+      "timestamp": "2026-12-14T17:58:15Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "docs(handoff): vol 64 §6.5 — #4640's remaining sub-decisions are answered, not open",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6661",
-      "timestamp": "2026-12-13T22:25:41Z",
+      "title": "feat(question-answers): promote and recheck accepted answers",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6695",
+      "timestamp": "2026-12-14T17:14:40Z",
       "source": "github"
     },
     {
