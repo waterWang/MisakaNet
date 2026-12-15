@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-14T19:41:25.556670+00:00",
+  "generated_at": "2026-12-15T15:29:04.370514+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "fix(board): digest 行的 id 真的用 comment_id（pending SELECT 漏了这一列）",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6699",
-      "timestamp": "2026-12-14T19:31:50Z",
+      "title": "chore: auto-update lessons.json, public counts and generated pages",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6733",
+      "timestamp": "2026-12-15T10:42:41Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "docs(handoff): vol 67 — unanswered board live; zero-review answers via quarantine + weighted promotion",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6698",
-      "timestamp": "2026-12-14T18:29:18Z",
+      "title": "feat(lessons): intake batch 2026-12-15",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6732",
+      "timestamp": "2026-12-15T10:26:08Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(site): browse block as three visual units（#6565 搬到当前 main 重生成）",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6696",
-      "timestamp": "2026-12-14T18:16:31Z",
+      "title": "fix(ci): adjust thank-you copy and spam-lock gate",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6731",
+      "timestamp": "2026-12-15T09:54:39Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(question-answers): honor promoted answer pins in sync",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6697",
-      "timestamp": "2026-12-14T17:58:15Z",
+      "title": "chore: auto-update lessons.json, public counts and generated pages",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6726",
+      "timestamp": "2026-12-15T08:34:00Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(question-answers): promote and recheck accepted answers",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6695",
-      "timestamp": "2026-12-14T17:14:40Z",
+      "title": "feat(lessons): intake batch 2026-12-15",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6724",
+      "timestamp": "2026-12-15T08:17:51Z",
       "source": "github"
     },
     {
