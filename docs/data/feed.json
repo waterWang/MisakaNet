@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-16T08:42:49.397454+00:00",
+  "generated_at": "2026-12-16T19:30:59.341846+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "docs(handoff): vol 69 — 2026-12-16",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6764",
-      "timestamp": "2026-12-16T08:22:53Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6763",
-      "timestamp": "2026-12-16T08:20:00Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "fix(seo): add intent-matching meta for docker-compose-basics",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6761",
-      "timestamp": "2026-12-16T07:52:57Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-16",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6759",
-      "timestamp": "2026-12-16T06:34:06Z",
+      "title": "fix(search-index): shard the published index before D1's row cap",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6776",
+      "timestamp": "2026-12-16T15:33:13Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
       "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6760",
-      "timestamp": "2026-12-16T06:33:56Z",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6775",
+      "timestamp": "2026-12-16T11:47:58Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "chore: auto-update lessons.json, public counts and generated pages",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6773",
+      "timestamp": "2026-12-16T10:43:23Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "feat(lessons): intake batch 2026-12-16",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6774",
+      "timestamp": "2026-12-16T10:37:17Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "docs(lessons): document the opt-in seo_title / seo_description overrides",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6769",
+      "timestamp": "2026-12-16T09:54:31Z",
       "source": "github"
     },
     {
