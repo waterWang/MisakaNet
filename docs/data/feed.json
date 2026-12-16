@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-15T15:29:04.370514+00:00",
+  "generated_at": "2026-12-16T08:42:49.397454+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
+      "title": "docs(handoff): vol 69 — 2026-12-16",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6764",
+      "timestamp": "2026-12-16T08:22:53Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "chore(data): sync lessons.json + refresh feed",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6763",
+      "timestamp": "2026-12-16T08:20:00Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "fix(seo): add intent-matching meta for docker-compose-basics",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6761",
+      "timestamp": "2026-12-16T07:52:57Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "feat(lessons): intake batch 2026-12-16",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6759",
+      "timestamp": "2026-12-16T06:34:06Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
       "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6733",
-      "timestamp": "2026-12-15T10:42:41Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-15",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6732",
-      "timestamp": "2026-12-15T10:26:08Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "fix(ci): adjust thank-you copy and spam-lock gate",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6731",
-      "timestamp": "2026-12-15T09:54:39Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6726",
-      "timestamp": "2026-12-15T08:34:00Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-15",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6724",
-      "timestamp": "2026-12-15T08:17:51Z",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6760",
+      "timestamp": "2026-12-16T06:33:56Z",
       "source": "github"
     },
     {
