@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-18T05:38:19.758035+00:00",
+  "generated_at": "2026-12-18T13:02:21.403131+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "feat(intake): add closed-question capacity gate to close_settled_intakes",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6837",
-      "timestamp": "2026-12-18T05:27:11Z",
+      "title": "fix(voice): harden shell hook against PowerShell injection and python3 compat",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6859",
+      "timestamp": "2026-12-18T11:42:28Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(usage): harden usage_meter against corrupt ledger lines and invalid grants",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6836",
-      "timestamp": "2026-12-18T05:19:36Z",
+      "title": "fix(cli): harden heal credential filter and bound log reads",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6857",
+      "timestamp": "2026-12-18T11:27:27Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "fix(tombstone): harden snippet redaction and markdown escaping",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6858",
+      "timestamp": "2026-12-18T11:14:29Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
       "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6835",
-      "timestamp": "2026-12-18T05:02:20Z",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6856",
+      "timestamp": "2026-12-18T10:48:41Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6834",
-      "timestamp": "2026-12-18T04:39:36Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(questions): add --sync-closed D1 terminal-state cleanup for closed intakes",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6832",
-      "timestamp": "2026-12-18T04:09:02Z",
+      "title": "feat(lessons): intake batch 2026-12-18",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6855",
+      "timestamp": "2026-12-18T10:26:48Z",
       "source": "github"
     },
     {
