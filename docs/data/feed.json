@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-17T22:16:10.484636+00:00",
+  "generated_at": "2026-12-18T05:38:19.758035+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "fix(search): close residual local-fts cache and board URL gaps",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6804",
-      "timestamp": "2026-12-17T22:10:17Z",
+      "title": "feat(intake): add closed-question capacity gate to close_settled_intakes",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6837",
+      "timestamp": "2026-12-18T05:27:11Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(worker): harden term-postings slots, status mapping and search top bounds",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6803",
-      "timestamp": "2026-12-17T21:19:08Z",
+      "title": "fix(usage): harden usage_meter against corrupt ledger lines and invalid grants",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6836",
+      "timestamp": "2026-12-18T05:19:36Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(worker): align hosted evidence labels and bound question board reads",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6802",
-      "timestamp": "2026-12-17T20:41:58Z",
+      "title": "chore: auto-update lessons.json, public counts and generated pages",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6835",
+      "timestamp": "2026-12-18T05:02:20Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(search): harden local FTS quality and CLI hook contract",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6800",
-      "timestamp": "2026-12-17T20:28:46Z",
+      "title": "chore(data): sync lessons.json + refresh feed",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6834",
+      "timestamp": "2026-12-18T04:39:36Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(search): close remaining term-postings P0 gaps on HTTP cold path and D1 reads (#6768)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6801",
-      "timestamp": "2026-12-17T20:05:29Z",
+      "title": "feat(questions): add --sync-closed D1 terminal-state cleanup for closed intakes",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6832",
+      "timestamp": "2026-12-18T04:09:02Z",
       "source": "github"
     },
     {
