@@ -1,9 +1,30 @@
 {
-  "generated_at": "2026-12-20T19:24:33.211864+00:00",
+  "generated_at": "2026-12-21T00:31:06.676562+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
+    {
+      "type": "merged_pr",
+      "title": "chore(deps): bump the github-actions group with 5 updates",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6874",
+      "timestamp": "2026-12-20T23:23:18Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "chore(deps): bump the pip group with 2 updates",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6873",
+      "timestamp": "2026-12-20T23:23:14Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "chore(deps-dev): bump wrangler from 4.173.1 to 4.176.0 in the npm group",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6872",
+      "timestamp": "2026-12-20T22:43:57Z",
+      "source": "github"
+    },
     {
       "type": "merged_pr",
       "title": "chore(main): release fatal-guard 0.3.4",
@@ -16,27 +37,6 @@
       "title": "feat(lessons): intake batch 2026-12-18",
       "url": "https://github.com/Ikalus1988/MisakaNet/pull/6855",
       "timestamp": "2026-12-18T10:26:48Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-16",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6774",
-      "timestamp": "2026-12-16T10:37:17Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-15",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6742",
-      "timestamp": "2026-12-15T18:16:52Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-14",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/6708",
-      "timestamp": "2026-12-14T21:47:46Z",
       "source": "github"
     },
     {
