@@ -1,9 +1,23 @@
 {
-  "generated_at": "2026-12-27T19:53:15.256386+00:00",
+  "generated_at": "2026-12-28T01:22:21.115481+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
+    {
+      "type": "merged_pr",
+      "title": "feat(lessons): intake batch 2026-12-27",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7164",
+      "timestamp": "2026-12-27T21:48:13Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "chore(data): sync lessons.json + refresh feed",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7166",
+      "timestamp": "2026-12-27T20:13:24Z",
+      "source": "github"
+    },
     {
       "type": "merged_pr",
       "title": "chore: auto-update lessons.json, public counts and generated pages",
@@ -23,20 +37,6 @@
       "title": "chore: auto-update lessons.json, public counts and generated pages",
       "url": "https://github.com/Ikalus1988/MisakaNet/pull/7162",
       "timestamp": "2026-12-27T18:50:33Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-27",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7161",
-      "timestamp": "2026-12-27T18:49:19Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "chore(main): release 3.48.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7158",
-      "timestamp": "2026-12-27T17:53:04Z",
       "source": "github"
     },
     {
