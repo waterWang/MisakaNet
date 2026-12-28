@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-28T01:22:21.115481+00:00",
+  "generated_at": "2026-12-28T11:55:05.699662+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-27",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7164",
-      "timestamp": "2026-12-27T21:48:13Z",
+      "title": "docs(d1): record the green restore-drill run and B3/B4 verified state",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7246",
+      "timestamp": "2026-12-28T08:34:56Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7166",
-      "timestamp": "2026-12-27T20:13:24Z",
+      "title": "chore(main): release 3.52.3",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7245",
+      "timestamp": "2026-12-28T08:34:34Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7165",
-      "timestamp": "2026-12-27T19:52:10Z",
+      "title": "fix(d1): drill verifies the snapshot against itself, not against a newer git",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7244",
+      "timestamp": "2026-12-28T08:04:08Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.49.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7163",
-      "timestamp": "2026-12-27T19:17:02Z",
+      "title": "chore(main): release 3.52.2",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7243",
+      "timestamp": "2026-12-28T08:00:51Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7162",
-      "timestamp": "2026-12-27T18:50:33Z",
+      "title": "fix(d1): drill's SQLite replay loads only corpus tables (lesson_usage has NUL bytes)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7231",
+      "timestamp": "2026-12-28T07:28:37Z",
       "source": "github"
     },
     {
