@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-29T07:25:39.649756+00:00",
+  "generated_at": "2026-12-29T17:27:55.692029+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
     {
       "type": "merged_pr",
-      "title": "feat(d1): isolated revision + audit model for D1-authored lessons (stage 2 prereq #4)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7312",
-      "timestamp": "2026-12-29T07:14:49Z",
+      "title": "docs(handoff): vol 77 — prerequisites met, Planner rulings, active freeze drill",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7363",
+      "timestamp": "2026-12-29T17:12:27Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "fix(cindy-plugin): harden submit_intake failures and market keywords",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7359",
+      "timestamp": "2026-12-29T17:10:46Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "test(intake): sweep every caller-controlled field through redactIntake",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7362",
+      "timestamp": "2026-12-29T16:37:59Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
       "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7297",
-      "timestamp": "2026-12-29T04:24:35Z",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7360",
+      "timestamp": "2026-12-29T16:29:53Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.54.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7296",
-      "timestamp": "2026-12-29T04:12:31Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "chore(data): sync lessons.json + refresh feed",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7295",
-      "timestamp": "2026-12-29T04:04:34Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "feat(lessons): intake batch 2026-12-29",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7292",
-      "timestamp": "2026-12-29T03:43:13Z",
+      "title": "docs(d1): Planner-on-owner decisions for stage 2 + prereq 2 evidence + active freeze drill",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7358",
+      "timestamp": "2026-12-29T16:26:41Z",
       "source": "github"
     },
     {
