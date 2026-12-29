@@ -1,9 +1,30 @@
 {
-  "generated_at": "2026-12-29T17:27:55.692029+00:00",
+  "generated_at": "2026-12-29T23:46:58.073384+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 13,
   "items": [
+    {
+      "type": "merged_pr",
+      "title": "chore(main): release 3.58.0",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7366",
+      "timestamp": "2026-12-29T17:58:05Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "docs(handoff): vol 78 — freeze evidence, stage2 prewiring, canary pending",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7368",
+      "timestamp": "2026-12-29T17:42:46Z",
+      "source": "github"
+    },
+    {
+      "type": "merged_pr",
+      "title": "feat(stage2): gate categories, backup retention, review workflow + production D1 endpoints",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7365",
+      "timestamp": "2026-12-29T17:33:47Z",
+      "source": "github"
+    },
     {
       "type": "merged_pr",
       "title": "docs(handoff): vol 77 — prerequisites met, Planner rulings, active freeze drill",
@@ -16,27 +37,6 @@
       "title": "fix(cindy-plugin): harden submit_intake failures and market keywords",
       "url": "https://github.com/Ikalus1988/MisakaNet/pull/7359",
       "timestamp": "2026-12-29T17:10:46Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "test(intake): sweep every caller-controlled field through redactIntake",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7362",
-      "timestamp": "2026-12-29T16:37:59Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "chore: auto-update lessons.json, public counts and generated pages",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7360",
-      "timestamp": "2026-12-29T16:29:53Z",
-      "source": "github"
-    },
-    {
-      "type": "merged_pr",
-      "title": "docs(d1): Planner-on-owner decisions for stage 2 + prereq 2 evidence + active freeze drill",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7358",
-      "timestamp": "2026-12-29T16:26:41Z",
       "source": "github"
     },
     {
