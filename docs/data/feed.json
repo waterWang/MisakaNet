@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-30T06:51:43.482572+00:00",
+  "generated_at": "2026-12-30T17:09:52.515942+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 14,
   "items": [
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.61.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7399",
-      "timestamp": "2026-12-30T06:30:06Z",
+      "title": "docs(handoff): vol 83 — stage3 evidence, stage2 canary, stage4/5 next",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7451",
+      "timestamp": "2026-12-30T17:06:13Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(stage3): export D1 lesson snapshots and publish them to R2",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7397",
-      "timestamp": "2026-12-30T06:03:39Z",
+      "title": "docs(stage2): record executed production canary evidence",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7449",
+      "timestamp": "2026-12-30T14:52:03Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(stage3): point fallback snapshot reads at D1-projected R2 host",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7398",
-      "timestamp": "2026-12-30T05:37:29Z",
+      "title": "chore(main): release 3.64.1",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7448",
+      "timestamp": "2026-12-30T14:42:51Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "docs(handoff): vol 80 — stage3 slice 1 raw source live verification",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7396",
-      "timestamp": "2026-12-30T05:14:29Z",
+      "title": "fix(publish-dist): percent-encode lesson slug in deployed page probe",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7444",
+      "timestamp": "2026-12-30T14:15:32Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.60.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7395",
-      "timestamp": "2026-12-30T05:00:02Z",
+      "title": "docs(handoff): vol 82 — stage3 slices submitted; CI/freeze next",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7432",
+      "timestamp": "2026-12-30T11:21:33Z",
       "source": "github"
     },
     {
