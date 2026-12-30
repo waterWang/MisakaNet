@@ -1,42 +1,58 @@
 {
-  "generated_at": "2026-12-29T23:46:58.073384+00:00",
+  "generated_at": "2026-12-30T06:51:43.482572+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
-  "item_count": 13,
+  "item_count": 14,
   "items": [
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.58.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7366",
-      "timestamp": "2026-12-29T17:58:05Z",
+      "title": "chore(main): release 3.61.0",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7399",
+      "timestamp": "2026-12-30T06:30:06Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "docs(handoff): vol 78 — freeze evidence, stage2 prewiring, canary pending",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7368",
-      "timestamp": "2026-12-29T17:42:46Z",
+      "title": "feat(stage3): export D1 lesson snapshots and publish them to R2",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7397",
+      "timestamp": "2026-12-30T06:03:39Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(stage2): gate categories, backup retention, review workflow + production D1 endpoints",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7365",
-      "timestamp": "2026-12-29T17:33:47Z",
+      "title": "feat(stage3): point fallback snapshot reads at D1-projected R2 host",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7398",
+      "timestamp": "2026-12-30T05:37:29Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "docs(handoff): vol 77 — prerequisites met, Planner rulings, active freeze drill",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7363",
-      "timestamp": "2026-12-29T17:12:27Z",
+      "title": "docs(handoff): vol 80 — stage3 slice 1 raw source live verification",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7396",
+      "timestamp": "2026-12-30T05:14:29Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(cindy-plugin): harden submit_intake failures and market keywords",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7359",
-      "timestamp": "2026-12-29T17:10:46Z",
+      "title": "chore(main): release 3.60.0",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7395",
+      "timestamp": "2026-12-30T05:00:02Z",
+      "source": "github"
+    },
+    {
+      "type": "challenge",
+      "title": "[Zero-Bounty] 试用 Pi 失败记忆扩展并提交 bug 报告（验收细则在正文）",
+      "url": "https://github.com/Ikalus1988/MisakaNet/issues/7377",
+      "labels": [
+        "help wanted",
+        "good first issue",
+        "feedback",
+        "needs-ac",
+        "agent-friendly",
+        "zero-bounty",
+        "status:competition"
+      ],
+      "timestamp": "2026-12-30T01:34:41Z",
       "source": "github"
     },
     {
