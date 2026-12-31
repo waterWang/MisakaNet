@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-31T17:22:14.695358+00:00",
+  "generated_at": "2026-12-31T23:44:47.988912+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 14,
   "items": [
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.71.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7585",
-      "timestamp": "2026-12-31T17:15:56Z",
+      "title": "chore(main): release 3.72.1",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7597",
+      "timestamp": "2026-12-31T20:46:40Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix: correct Stage 5 public claims and wire D1 snapshot into local stdio",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7584",
-      "timestamp": "2026-12-31T17:02:36Z",
+      "title": "test(integrations): replace CodeQL-flagged endpoint substring check",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7596",
+      "timestamp": "2026-12-31T20:33:28Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(cindy-plugin): trim low-value tools and orphan draft state (1.9.3)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7583",
-      "timestamp": "2026-12-31T16:49:56Z",
+      "title": "fix(cindy-plugin): fix P0 failure lookup and P1 persistence/Pi guidance (1.9.4)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7594",
+      "timestamp": "2026-12-31T20:20:29Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(cindy-plugin): record 1.9.2 as the approved market version",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7580",
-      "timestamp": "2026-12-31T16:37:10Z",
+      "title": "docs(integrations): sync status matrix and fix stale endpoint recipes",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7595",
+      "timestamp": "2026-12-31T20:19:11Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.70.2",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7578",
-      "timestamp": "2026-12-31T15:59:36Z",
+      "title": "chore(repo): prune stale docs and bucket standalone scripts",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7593",
+      "timestamp": "2026-12-31T19:48:53Z",
       "source": "github"
     },
     {
