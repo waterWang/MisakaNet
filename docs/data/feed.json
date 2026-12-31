@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-30T23:47:49.621586+00:00",
+  "generated_at": "2026-12-31T06:53:31.352404+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 14,
   "items": [
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.66.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7460",
-      "timestamp": "2026-12-30T19:03:04Z",
+      "title": "chore(main): release misakanet-setup 0.12.0",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7160",
+      "timestamp": "2026-12-31T04:14:19Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(cindy-plugin): bundle the Pi extension as a generated adapter",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7459",
-      "timestamp": "2026-12-30T18:33:19Z",
+      "title": "feat(stage4): decouple site publishing from Git->D1 write freeze (S4-5)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7490",
+      "timestamp": "2026-12-31T04:01:54Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.65.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7458",
-      "timestamp": "2026-12-30T18:21:20Z",
+      "title": "feat(misakanet-setup): add Pi coding agent host",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7357",
+      "timestamp": "2026-12-31T03:52:26Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(pi): model-callable lesson tools, failure relevance gate, 4s timeout and npm publish path",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7450",
-      "timestamp": "2026-12-30T17:55:51Z",
+      "title": "chore(main): release 3.67.0",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7474",
+      "timestamp": "2026-12-31T03:47:04Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.64.2",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7457",
-      "timestamp": "2026-12-30T17:51:29Z",
+      "title": "test: decouple offline fixtures from the git lessons corpus (S4-2)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7488",
+      "timestamp": "2026-12-31T03:29:15Z",
       "source": "github"
     },
     {
