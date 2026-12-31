@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-31T06:53:31.352404+00:00",
+  "generated_at": "2026-12-31T17:22:14.695358+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 14,
   "items": [
     {
       "type": "merged_pr",
-      "title": "chore(main): release misakanet-setup 0.12.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7160",
-      "timestamp": "2026-12-31T04:14:19Z",
+      "title": "chore(main): release 3.71.0",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7585",
+      "timestamp": "2026-12-31T17:15:56Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(stage4): decouple site publishing from Git->D1 write freeze (S4-5)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7490",
-      "timestamp": "2026-12-31T04:01:54Z",
+      "title": "fix: correct Stage 5 public claims and wire D1 snapshot into local stdio",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7584",
+      "timestamp": "2026-12-31T17:02:36Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(misakanet-setup): add Pi coding agent host",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7357",
-      "timestamp": "2026-12-31T03:52:26Z",
+      "title": "feat(cindy-plugin): trim low-value tools and orphan draft state (1.9.3)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7583",
+      "timestamp": "2026-12-31T16:49:56Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.67.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7474",
-      "timestamp": "2026-12-31T03:47:04Z",
+      "title": "chore(cindy-plugin): record 1.9.2 as the approved market version",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7580",
+      "timestamp": "2026-12-31T16:37:10Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "test: decouple offline fixtures from the git lessons corpus (S4-2)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7488",
-      "timestamp": "2026-12-31T03:29:15Z",
+      "title": "chore(main): release 3.70.2",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7578",
+      "timestamp": "2026-12-31T15:59:36Z",
       "source": "github"
     },
     {
