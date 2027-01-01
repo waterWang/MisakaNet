@@ -1,42 +1,42 @@
 {
-  "generated_at": "2027-01-01T07:17:29.687962+00:00",
+  "generated_at": "2027-01-01T17:36:29.610613+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 14,
   "items": [
     {
       "type": "merged_pr",
-      "title": "fix(search): anchor-aware rerank and CJK alias/floor recall for review query",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7645",
-      "timestamp": "2027-01-01T06:06:51Z",
+      "title": "chore: P2 cleanup — pending-review visibility, retired write_lesson copy, stale audit auto-close",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7712",
+      "timestamp": "2027-01-01T17:22:43Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(mcp)!: make stdio a hosted thin proxy; retire local write_lesson",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7644",
-      "timestamp": "2027-01-01T05:59:14Z",
+      "title": "ci(schema): apply revision-decision unique index migration in apply-d1-schema",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7713",
+      "timestamp": "2027-01-01T17:12:40Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(cindy-plugin): record 1.9.5 marketplace approval",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7643",
-      "timestamp": "2027-01-01T05:56:01Z",
+      "title": "fix(intake): remaining P1 hardening — listing truncation, unique D1 decision, publish conflict guards",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7710",
+      "timestamp": "2027-01-01T16:58:46Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 3.72.4",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7628",
-      "timestamp": "2027-01-01T05:19:12Z",
+      "title": "fix(worker): get_lesson stops falling back to deleted Git lessons/ on D1 failure",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7709",
+      "timestamp": "2027-01-01T16:42:58Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(cindy-plugin): prepare 1.6.40 / 1.9.5 release bump",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7629",
-      "timestamp": "2027-01-01T05:13:18Z",
+      "title": "fix(intake): D1 snapshot for receipt readers; route non-convertible review band out of pending-review",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7708",
+      "timestamp": "2027-01-01T16:21:32Z",
       "source": "github"
     },
     {
