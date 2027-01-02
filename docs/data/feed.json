@@ -1,42 +1,42 @@
 {
-  "generated_at": "2027-01-01T23:52:35.902378+00:00",
+  "generated_at": "2027-01-02T06:48:29.062020+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 14,
   "items": [
     {
       "type": "merged_pr",
-      "title": "chore: P2 cleanup — pending-review visibility, retired write_lesson copy, stale audit auto-close",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7712",
-      "timestamp": "2027-01-01T17:22:43Z",
+      "title": "feat(auto-publish): close issues after auto-published (and backfill open ones)",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7761",
+      "timestamp": "2027-01-02T06:37:56Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "ci(schema): apply revision-decision unique index migration in apply-d1-schema",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7713",
-      "timestamp": "2027-01-01T17:12:40Z",
+      "title": "chore(main): release 4.1.0",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7760",
+      "timestamp": "2027-01-02T06:17:35Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(intake): remaining P1 hardening — listing truncation, unique D1 decision, publish conflict guards",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7710",
-      "timestamp": "2027-01-01T16:58:46Z",
+      "title": "feat(auto-publish): scale batch pipeline to hundreds/thousands of intakes per day",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7759",
+      "timestamp": "2027-01-02T06:05:12Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(worker): get_lesson stops falling back to deleted Git lessons/ on D1 failure",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7709",
-      "timestamp": "2027-01-01T16:42:58Z",
+      "title": "chore(main): release 4.0.0",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7646",
+      "timestamp": "2027-01-02T05:49:39Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "fix(intake): D1 snapshot for receipt readers; route non-convertible review band out of pending-review",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7708",
-      "timestamp": "2027-01-01T16:21:32Z",
+      "title": "feat(intake): auto-publish gate-pass pending-review candidates to D1",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7731",
+      "timestamp": "2027-01-02T04:21:04Z",
       "source": "github"
     },
     {
