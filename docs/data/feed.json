@@ -1,42 +1,42 @@
 {
-  "generated_at": "2027-01-02T06:48:29.062020+00:00",
+  "generated_at": "2027-01-02T16:26:27.748269+00:00",
   "repo": "https://github.com/Ikalus1988/MisakaNet",
   "site": "https://misakanet.org",
   "item_count": 14,
   "items": [
     {
       "type": "merged_pr",
-      "title": "feat(auto-publish): close issues after auto-published (and backfill open ones)",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7761",
-      "timestamp": "2027-01-02T06:37:56Z",
+      "title": "chore(main): release 4.2.6",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7834",
+      "timestamp": "2027-01-02T15:43:18Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 4.1.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7760",
-      "timestamp": "2027-01-02T06:17:35Z",
+      "title": "fix(intake): treat hyphenated numeric prose phrases as prose",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7833",
+      "timestamp": "2027-01-02T15:28:14Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(auto-publish): scale batch pipeline to hundreds/thousands of intakes per day",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7759",
-      "timestamp": "2027-01-02T06:05:12Z",
+      "title": "fix(gitleaks): exempt lowercase two-word vocabulary slugs",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7830",
+      "timestamp": "2027-01-02T15:24:56Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "chore(main): release 4.0.0",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7646",
-      "timestamp": "2027-01-02T05:49:39Z",
+      "title": "fix(intake): allowlist public terms and clear stale skip label",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7832",
+      "timestamp": "2027-01-02T15:17:31Z",
       "source": "github"
     },
     {
       "type": "merged_pr",
-      "title": "feat(intake): auto-publish gate-pass pending-review candidates to D1",
-      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7731",
-      "timestamp": "2027-01-02T04:21:04Z",
+      "title": "docs(d1): close out Stage 5 observation and sync migration docs",
+      "url": "https://github.com/Ikalus1988/MisakaNet/pull/7829",
+      "timestamp": "2027-01-02T15:07:20Z",
       "source": "github"
     },
     {
